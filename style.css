@@ -329,6 +329,64 @@ a.meta-badge-link {
   line-height: 1.5;
 }
 
+/* Nested Fieldnote Excerpt Dropdowns */
+.fieldnote-entry summary {
+  display: block;
+  font-size: inherit;
+  font-weight: normal;
+  cursor: pointer;
+  list-style: none;
+}
+
+.fieldnote-entry summary::before,
+.fieldnote-entry summary::-webkit-details-marker {
+  display: none;
+  content: none;
+}
+
+.fieldnote-preview {
+  margin-top: 0.35rem;
+  color: #555555;
+  font-size: 0.9rem;
+}
+
+.fieldnote-preview::after {
+  content: " [ read ↓ ]";
+  font-family: monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  color: #555555;
+}
+
+.fieldnote-entry summary:hover .fieldnote-preview::after {
+  color: #db2428;
+}
+
+.fieldnote-entry[open] .fieldnote-preview {
+  color: #222222;
+}
+
+.fieldnote-entry[open] .fieldnote-preview::after {
+  content: " [ close ↑ ]";
+}
+
+.fieldnote-excerpt {
+  margin-top: 0.85rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #222222;
+  max-width: 60ch;
+}
+
+.fieldnote-excerpt p {
+  margin: 0 0 0.85rem 0;
+}
+
+.fieldnote-excerpt p:last-child {
+  margin-bottom: 0;
+}
+
 /* Site Footer */
 .site-footer {
   border-top: 1px solid #111111;
