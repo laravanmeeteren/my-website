@@ -231,6 +231,50 @@
     </summary>
     <div class="inquiry-details">
       <p>Notes from site visits to art organisations in Bangkok, Hong Kong and elsewhere. Slightly sanitized excerpts, added as they accumulate.</p>
+
+      <style>
+        .fieldnote-entry summary {
+          display: block;
+          cursor: pointer;
+          list-style: none;
+        }
+        .fieldnote-entry summary::-webkit-details-marker {
+          display: none;
+        }
+        .fieldnote-entry summary:hover em {
+          text-decoration: underline;
+        }
+        .fieldnote-preview {
+          margin-top: 0.35rem;
+          color: #555;
+          font-size: 0.9rem;
+        }
+        .fieldnote-preview::after {
+          content: " ↓";
+          font-size: 0.85em;
+          color: #777;
+        }
+        .fieldnote-entry[open] .fieldnote-preview::after {
+          content: " ↑";
+        }
+        .fieldnote-excerpt {
+          margin: 0.75rem 0 1.25rem 0.25rem;
+          padding-left: 1rem;
+          border-left: 1px solid #bbb;
+          font-family: inherit;
+          font-size: 0.88rem;
+          line-height: 1.6;
+          color: #333;
+          max-width: 58ch;
+        }
+        .fieldnote-excerpt p {
+          margin: 0 0 0.85rem 0;
+        }
+        .fieldnote-excerpt p:last-child {
+          margin-bottom: 0;
+        }
+      </style>
+
       <ul class="output-list">
 
         <li>
@@ -289,14 +333,35 @@
         </li>
 
         <li>
-          <span class="hover-thumb">
-            <span class="meta-badge">[ FIELDNOTE 001 – Bangkok ]</span>
-            <em>Kinjai Contemporary — Family Recipe</em> (Dec 2025)
-            <img src="family_recipe_kinjai.jpg" class="thumb-preview" alt="Family Recipe preview">
-          </span>
-          <div style="margin-top: 0.35rem; color: #555; font-size: 0.9rem;">
-            To be added
-          </div>
+          <details class="fieldnote-entry" name="fieldnotes">
+            <summary>
+              <span class="hover-thumb">
+                <span class="meta-badge">[ FIELDNOTE 001 – Bangkok ]</span>
+                <em>Kinjai Contemporary — Family Recipe</em> (Dec 2025)
+                <img src="family_recipe_kinjai.jpg" class="thumb-preview" alt="Family Recipe preview">
+              </span>
+              <div class="fieldnote-preview">
+                After the screening ends, everyone goes up…
+              </div>
+            </summary>
+            <div class="fieldnote-excerpt">
+              <p>Outside, on the roof terrace, food has been prepared. People are serving and putting it onto plates—rice, tom yum (Sina’s family recipe, people say), grilled pork. Beers are taken from a cooler filled with ice. 80 baht a bottle; pay via QR code.</p>
+
+              <p>We get food and sit on the floor, as other people do too. I get awkward and knock over my beer. No paper to clean up the spill. Oh well. It is fine. We eat. Get more food.</p>
+
+              <p>I see M. He sits on a stool and I decide to join him. We catch up. I ask him about work. He says, "Eh, capitalism, trying to stay afloat." He has worked for a content creation agency for five years already—it’s shit, pays the bills. We discuss the Bangkok Art Book Fair and also his participation in a performance piece at the Bangkok Kunsthalle last year, where I last saw him. We both struggle to recall the name of the (European) artist. I ask him if the end of the performance—where the curator, the director, and another curator/son of the founder joined in—was rehearsed. He says it was planned, but not rehearsed.</p>
+
+              <p>We are told that there is a music performance starting.</p>
+
+              <p>Moving inside, I go to the front, then gradually retreat to lean against the wall when space opens up.</p>
+
+              <p>People here have a particular style. Dark wide-legged pants. Dark jackets. Standing in front of me is someone with an outline of Bangkok’s Democracy Monument stitched in white thread onto the back pocket of their black jeans.</p>
+
+              <p>One guy, standing to the side of the performer and communicating with him in glances and gestures, wears a funnel-neck coat with a double row of buttons, closed. His toes are peeking out under his wide-legged pants. Slippers.</p>
+
+              <p>Through the window, the elevated highway is right next to us. The BTS flashes by, crossing it—to the left, toward Bang Yi Khan station.</p>
+            </div>
+          </details>
         </li>
 
       </ul>
@@ -309,6 +374,7 @@
         </li>
       </ul>
     </section>
+
               
     <!-- Statement on Ethics & Co-Authorship -->
     <section class="ethics-box">
