@@ -238,8 +238,11 @@
           cursor: pointer;
           list-style: none;
         }
+        .fieldnote-entry summary::before,
+        .fieldnote-entry summary::after,
         .fieldnote-entry summary::-webkit-details-marker {
           display: none;
+          content: none;
         }
         .fieldnote-entry summary:hover em {
           text-decoration: underline;
@@ -250,22 +253,23 @@
           font-size: 0.9rem;
         }
         .fieldnote-preview::after {
-          content: " ↓";
-          font-size: 0.85em;
-          color: #777;
+          content: " [ read ↓ ]";
+          font-family: monospace;
+          font-size: 0.8em;
+          color: #666;
+        }
+        .fieldnote-entry[open] .fieldnote-preview {
+          color: #222;
         }
         .fieldnote-entry[open] .fieldnote-preview::after {
-          content: " ↑";
+          content: " [ close ↑ ]";
         }
         .fieldnote-excerpt {
-          margin: 0.75rem 0 1.25rem 0.25rem;
-          padding-left: 1rem;
-          border-left: 1px solid #bbb;
-          font-family: inherit;
-          font-size: 0.88rem;
-          line-height: 1.6;
-          color: #333;
-          max-width: 58ch;
+          margin-top: 0.75rem;
+          font-size: 0.9rem;
+          line-height: 1.65;
+          color: #222;
+          max-width: 60ch;
         }
         .fieldnote-excerpt p {
           margin: 0 0 0.85rem 0;
@@ -274,6 +278,7 @@
           margin-bottom: 0;
         }
       </style>
+
 
       <ul class="output-list">
 
