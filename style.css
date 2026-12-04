@@ -364,6 +364,9 @@ a.meta-badge-link {
 
 .fieldnote-entry[open] .fieldnote-preview {
   color: #222222;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  max-width: 60ch;
 }
 
 .fieldnote-entry[open] .fieldnote-preview::after {
