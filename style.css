@@ -308,25 +308,14 @@ a.meta-badge-link {
 }
 
 /* ==========================================================================
-   Fieldnotes Stream & Ethics Box
+   Index Introduction & Fieldnotes
    ========================================================================== */
-.ethics-box {
-  border: 1px solid #111111;
-  padding: 1.25rem;
-  background-color: rgba(0, 0, 0, 0.02);
-  margin-bottom: 2.5rem;
-}
-
-.ethics-title {
-  font-family: monospace;
-  font-size: 0.95rem;
-  margin-bottom: 0.5rem;
-}
-
-.ethics-box p {
+.index-note {
+  max-width: 65ch;
+  margin-bottom: 1.5rem;
   font-size: 0.85rem;
-  color: #333333;
-  line-height: 1.5;
+  line-height: 1.65;
+  color: #444444;
 }
 
 /* Nested Fieldnote Excerpt Dropdowns */
