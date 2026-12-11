@@ -323,17 +323,15 @@ a.meta-badge-link {
   margin-left: 0.5rem;
   vertical-align: middle;
   line-height: 1.1;
-  animation: brutalist-pulse 3.2s infinite ease-in-out;
+  animation: brutalist-pulse 3s infinite ease-in-out;
 }
 
 @keyframes brutalist-pulse {
   0%, 100% {
-    opacity: 1;
     box-shadow: 2px 2px 0px #111111;
   }
   50% {
-    opacity: 0.78;
-    box-shadow: 2px 2px 0px rgba(17, 17, 17, 0.5);
+    box-shadow: 3px 3px 0px #111111;
   }
 }
 
