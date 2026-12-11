@@ -307,6 +307,37 @@ a.meta-badge-link {
   vertical-align: middle;
 }
 
+/* Popping New Fieldnote Badge */
+.badge-new {
+  display: inline-block;
+  font-family: monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: #db2428; /* Matches your existing hover red */
+  color: #ffffff;
+  border: 1px solid #111111;
+  box-shadow: 2px 2px 0px #111111; /* Crisp brutalist pop shadow */
+  padding: 0.1rem 0.45rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  line-height: 1.2;
+  animation: new-badge-pop 2.2s infinite ease-in-out;
+}
+
+@keyframes new-badge-pop {
+  0%, 100% {
+    transform: translate(0, 0);
+    box-shadow: 2px 2px 0px #111111;
+  }
+  50% {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #111111, 0 0 8px rgba(219, 36, 40, 0.45);
+  }
+}
+
+
 /* ==========================================================================
    Index Introduction & Fieldnotes
    ========================================================================== */
